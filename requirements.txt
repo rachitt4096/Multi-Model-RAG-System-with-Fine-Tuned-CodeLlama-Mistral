@@ -1,0 +1,40 @@
+# Core Dependencies
+torch
+transformers
+peft
+bitsandbytes
+accelerate
+
+# RAG Components
+langchain
+langchain-community
+chromadb
+sentence-transformers
+
+# Training
+datasets
+trl
+tensorboard
+
+# API & Frontend
+fastapi
+uvicorn
+streamlit
+python-multipart
+pydantic
+
+# Data Processing
+pandas
+numpy
+requests
+
+# Utilities
+python-dotenv
+tqdm
+pyyaml
+colorama
+
+# Development (optional)
+pytest
+black
+flake8

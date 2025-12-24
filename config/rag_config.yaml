@@ -1,0 +1,47 @@
+# RAG Configuration
+
+vector_store:
+  type: "chromadb"
+  persist_directory: "./vector_stores"
+  embedding_model: "all-MiniLM-L6-v2"
+  
+  collections:
+    code:
+      name: "code_samples"
+      chunk_size: 800
+      chunk_overlap: 100
+    business:
+      name: "business_docs"
+      chunk_size: 1000
+      chunk_overlap: 150
+
+retrieval:
+  top_k: 5
+  similarity_threshold: 0.7
+  rerank: false
+
+query_router:
+  code_keywords:
+    - "code"
+    - "function"
+    - "class"
+    - "python"
+    - "javascript"
+    - "algorithm"
+    - "debug"
+    - "implement"
+  
+  business_keywords:
+    - "meeting"
+    - "summary"
+    - "decision"
+    - "action item"
+    - "report"
+    - "analysis"
+    - "business"
+    - "strategy"
+
+generation:
+  max_tokens: 512
+  temperature: 0.7
+  stream: false
